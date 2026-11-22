@@ -1,0 +1,41 @@
+# Arquivos compilados e dependências (o mix regenera)
+/_build/
+/deps/
+*.ez
+
+# Cobertura de testes e documentação gerada
+/cover/
+/doc/
+
+# Arquivos de busca do Elixir Language Server / editores
+/.elixir_ls/
+/.elixir-tools/
+/.lexical/
+.vscode/
+.idea/
+
+# Dump de erros do Erlang
+erl_crash.dump
+
+# Pacote gerado pelo "mix hex.build"
+hello-*.tar
+
+# Arquivos temporários
+/tmp/
+
+# Arquivos de variáveis de ambiente (segredos)
+.env
+.env.*
+
+# Pacotes zip do projeto
+*.zip
+
+# Build do JavaScript (gerado pelo esbuild). 
+# O CSS em priv/static/assets/css e default.css FICAM no repositório,
+# pois, com --no-tailwind, eles são editados à mão.
+/priv/static/assets/js/
+/priv/static/cache_manifest.json
+
+# Sistema operacional
+.DS_Store
+Thumbs.db

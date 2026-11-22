@@ -1,0 +1,29 @@
+/* This file is for your main application CSS */
+.saudacao-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #f3f4f8, #e2e8f3);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+.saudacao-card {
+  background: #9ca3af;
+  padding: 3rem 4rem;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.25);
+}
+
+.saudacao-card h1 {
+  margin: 0;
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #111827;
+}
+
+.saudacao-emoji {
+  margin: 1rem 0 0;
+  font-size: 3rem;
+}

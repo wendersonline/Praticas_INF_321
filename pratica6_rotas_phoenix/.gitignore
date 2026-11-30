@@ -1,0 +1,50 @@
+# Diretório onde o Mix escreve os artefatos compilados
+/_build/
+
+# Relatórios de cobertura ("mix test --cover")
+/cover/
+
+# Dependências baixadas pelo Mix ("mix deps.get")
+/deps/
+
+# Documentação gerada ("mix docs")
+/doc/
+
+# Arquivos .fetch (caso edite deps localmente)
+/.fetch
+
+# Dump gerado quando a VM do Erlang cai
+erl_crash.dump
+
+# Artefatos de archive ("mix archive.build")
+*.ez
+
+# Arquivos temporários (ex.: de testes)
+/tmp/
+
+# Tarball de pacote Hex ("mix hex.build")
+rumbl-*.tar
+
+# Assets gerados pelas ferramentas de build (Tailwind/esbuild)
+/priv/static/assets/
+
+# Cache de assets com digest
+/priv/static/cache_manifest.json
+
+# Node.js/npm (caso use)
+npm-debug.log
+/assets/node_modules/
+
+# Variáveis de ambiente e segredos locais
+.env
+.env.*
+*.secret.exs
+
+# Editores e sistema operacional
+.elixir_ls/
+.lexical/
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store

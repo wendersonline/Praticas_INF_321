@@ -1,0 +1,21 @@
+<Layouts.app flash={@flash}>
+  <h1 class="text-2xl font-bold mb-4">Vídeo {@video.id}</h1>
+
+  <ul class="mb-4">
+    <li><strong>ID:</strong> {@video.id}</li>
+    <li><strong>Título:</strong> {@video.title}</li>
+    <li><strong>URL:</strong> <.link href={@video.url}>{@video.url}</.link></li>
+  </ul>
+
+  <iframe
+    class="w-full aspect-video mb-4"
+    src={@video.url}
+    title={@video.title}
+    allowfullscreen
+  >
+  </iframe>
+
+  <p>**Video ilustrativo</p>
+
+  <.link navigate={~p"/videos"}>← Voltar para a lista</.link>
+</Layouts.app>

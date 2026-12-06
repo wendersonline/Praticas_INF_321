@@ -1,0 +1,7 @@
+<Layouts.app flash={@flash}>
+  <h1 class="text-2xl font-bold mb-4">New User</h1>
+
+  <.user_form changeset={@changeset} action={~p"/users"} button_label="Create User" />
+
+  <.link navigate={~p"/users"}>Back</.link>
+</Layouts.app>
